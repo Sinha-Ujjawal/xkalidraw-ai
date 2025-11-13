@@ -1,0 +1,5 @@
+Generate the HTML/SVG code of the provided image. The output should only contain the HTML/SVG code in the below format-
+
+```html
+... put the code here ...
+```
